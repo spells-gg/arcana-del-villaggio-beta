@@ -7,8 +7,9 @@ Un giovane mago conosce una scuola di magia sola. Nove maestri custodiscono le a
 ## Capitoli
 
 1. **Il respiro del monte** (scuola Elementi): il Monastero delle Quattro Vette, il Leone di giada e la maestra Zefira.
+2. **Le radici del cielo** (scuola Legno): il Villaggio sospeso, il Cervo di corteccia e il maestro Silvano.
 
-Gli altri otto risultano "In arrivo". Andando avanti si aprono anche l'esplorazione libera, lo zaino, le armi, la coop, le sfide ai boss e il roguelike.
+Gli altri sette arriveranno più avanti. Andando avanti si aprono anche l'esplorazione libera, lo zaino, le armi, la coop, le sfide ai boss e il roguelike.
 
 ## Come funziona
 
