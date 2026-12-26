@@ -2,14 +2,21 @@
 
 Gioco 3D di magia nel browser, con una modalità storia. Si gioca qui: **https://spells-gg.github.io/arcana-del-villaggio-beta/**
 
-Un giovane mago conosce una scuola di magia sola. Nove maestri custodiscono le altre: ogni capitolo è un luogo nuovo con cinque ondate di nemici, un guardiano e un maestro. Chi lo batte impara la sua scuola per sempre e apre il capitolo dopo. È una versione in lavorazione: i capitoli arrivano uno alla volta.
+Un giovane mago conosce una scuola di magia sola. Nove maestri custodiscono le altre: ogni capitolo è un luogo nuovo con cinque ondate di nemici, un guardiano e un maestro. Chi lo batte impara la sua scuola per sempre. È una versione in lavorazione: per ora tutti i capitoli pronti sono aperti da subito e si giocano nell'ordine che si vuole.
 
 ## Capitoli
 
 1. **Il respiro del monte** (scuola Elementi): il Monastero delle Quattro Vette, il Leone di giada e la maestra Zefira.
 2. **Le radici del cielo** (scuola Legno): il Villaggio sospeso, il Cervo di corteccia e il maestro Silvano.
+3. **Il mare spaccato** (scuola Cataclismi): il Relitto del gigante, Nonna Spirale e il maestro Maroso.
+4. **La notte chiusa** (scuola Jujutsu): il Quartiere nella barriera, il Centopiedi dei semafori e la maestra Malacorda.
+5. **La volpe rossa** (scuola 9 Tails): la Valle degli aceri, il Custode di pietra e il maestro Fulvo.
+6. **Pioggia di spade** (scuola Susanoo): il Campo dell'esiliato, il Colosso di ferro vecchio e il maestro Corvino.
+7. In arrivo.
+8. **Cuore di metallo** (scuola Egida): l'Officina volante, la Fornace a sei zampe e il maestro Cobalto.
+9. **L'ultimo cancello** (scuola Mandala): il Santuario che si piega, il Custode dello specchio e il maestro Arcanio.
 
-Gli altri sette arriveranno più avanti. Andando avanti si aprono anche l'esplorazione libera, lo zaino, le armi, la coop, le sfide ai boss e il roguelike.
+Andando avanti si aprono anche l'esplorazione libera, lo zaino, le armi, la coop, le sfide ai boss e il roguelike.
 
 ## Come funziona
 
