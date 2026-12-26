@@ -12,7 +12,7 @@ Un giovane mago conosce una scuola di magia sola. Nove maestri custodiscono le a
 4. **La notte chiusa** (scuola Jujutsu): il Quartiere nella barriera, il Centopiedi dei semafori e la maestra Malacorda.
 5. **La volpe rossa** (scuola 9 Tails): la Valle degli aceri, il Custode di pietra e il maestro Fulvo.
 6. **Pioggia di spade** (scuola Susanoo): il Campo dell'esiliato, il Colosso di ferro vecchio e il maestro Corvino.
-7. In arrivo.
+7. **Il trono d'ombra** (scuola Shadow King): la Cittadella sotterranea e il maestro Notturno.
 8. **Cuore di metallo** (scuola Egida): l'Officina volante, la Fornace a sei zampe e il maestro Cobalto.
 9. **L'ultimo cancello** (scuola Mandala): il Santuario che si piega, il Custode dello specchio e il maestro Arcanio.
 
