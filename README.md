@@ -16,7 +16,7 @@ Un giovane mago conosce una scuola di magia sola. Nove maestri custodiscono le a
 8. **Cuore di metallo** (scuola Egida): l'Officina volante, la Fornace a sei zampe e il maestro Cobalto.
 9. **L'ultimo cancello** (scuola Mandala): il Santuario che si piega, il Custode dello specchio e il maestro Arcanio.
 
-Andando avanti si aprono anche l'esplorazione libera, lo zaino, le armi, la coop, le sfide ai boss e il roguelike.
+Andando avanti si aprono anche l'esplorazione libera, lo zaino, le armi, la coop libera, le sfide ai boss e il roguelike. La storia si gioca in coop dall'inizio, fino a quattro, con i progressi salvati per tutti.
 
 ## Come funziona
 
